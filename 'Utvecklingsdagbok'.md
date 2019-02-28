@@ -15,3 +15,7 @@ Inlägg skall inehålla
   Har skapat ett grundläggande system som listar alla posts på första sidan samt ett inloggningssystem som jämför ett hashat lösenord mot ett hashat lösenord med samma användarnamn i databasen. Implementerade också en knapp för att skapa användare. Började implementera ett sessions system så att enbart inloggade användare kan göra inlägg.
 Jag bör fortsätta på det nästa gång. Hade lite problem med att hitta hur man använder två submit-knappar till en form. Hade också problem att implementera sessions då jag skrev "sessions" istället för "session".
 
+2019-02-29 
+  fortsatte på userspecific page. ska fortsätta att implementera den nästa gång.
+
+
