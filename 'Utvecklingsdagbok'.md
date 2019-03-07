@@ -18,4 +18,6 @@ Jag bör fortsätta på det nästa gång. Hade lite problem med att hitta hur ma
 2019-02-29 
   fortsatte på userspecific page. ska fortsätta att implementera den nästa gång.
 
-
+2019-03-07 
+  fixade en  bugg med becrypt i inloggningssystemet och implementerade ett system med symboler så att man kan surfa in till andras användares sidor. 
+Månste fixa edit knapp på användarsidorna och display av användar posts på sidorna.
